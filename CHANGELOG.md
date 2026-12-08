@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.5](https://github.com/FreezeManny/PaceStrip/compare/pacestrip-v0.4.4...pacestrip-v0.4.5) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** bump flutter_blue_plus from 2.3.15 to 2.3.16 ([#55](https://github.com/FreezeManny/PaceStrip/issues/55)) ([3dae303](https://github.com/FreezeManny/PaceStrip/commit/3dae3030b8bcffea17cdefbaaab0fe02782662d9))
+
 ## [0.4.4](https://github.com/FreezeManny/PaceStrip/compare/pacestrip-v0.4.3...pacestrip-v0.4.4) (2026-11-16)
 
 
