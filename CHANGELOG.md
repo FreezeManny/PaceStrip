@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.4.6](https://github.com/FreezeManny/PaceStrip/compare/pacestrip-v0.4.5...pacestrip-v0.4.6) (2026-12-29)
+
+
+### Bug Fixes
+
+* creds on build match ([53194ec](https://github.com/FreezeManny/PaceStrip/commit/53194ec7d344021b105a809404de3774ec8ab32a))
+* **deps:** bump flutter_blue_plus from 2.3.16 to 2.3.17 ([#61](https://github.com/FreezeManny/PaceStrip/issues/61)) ([cf7d821](https://github.com/FreezeManny/PaceStrip/commit/cf7d821be16b260823c187a55f0a9aa1b6f793fc))
+* **deps:** bump permission_handler from 13.0.2 to 13.1.1 ([#59](https://github.com/FreezeManny/PaceStrip/issues/59)) ([0c7132f](https://github.com/FreezeManny/PaceStrip/commit/0c7132f8c16ddd9954a60a79e1a954e9ed4794f8))
+* **deps:** bump provider from 6.1.5+1 to 6.1.6 ([#60](https://github.com/FreezeManny/PaceStrip/issues/60)) ([19ceabc](https://github.com/FreezeManny/PaceStrip/commit/19ceabcfc14dc29d6c4eabccd37ec9ee8986cff6))
+
 ## [0.4.5](https://github.com/FreezeManny/PaceStrip/compare/pacestrip-v0.4.4...pacestrip-v0.4.5) (2026-12-07)
 
 
