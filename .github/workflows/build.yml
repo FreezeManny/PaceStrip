@@ -35,16 +35,25 @@ jobs:
       - run: flutter test
       - name: Set up release signing
         env:
+          RELEASE_TAG: ${{ inputs.release_tag }}
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
           if [ -z "$KEYSTORE_BASE64" ]; then
+            if [ -n "$RELEASE_TAG" ]; then
+              echo "::error::KEYSTORE_BASE64 secret is required for tagged releases ($RELEASE_TAG)."
+              exit 1
+            fi
             echo "::warning::No KEYSTORE_BASE64 secret; building with debug signing."
             exit 0
           fi
-          echo "$KEYSTORE_BASE64" | base64 -d > android/app/release.jks
+          if [ -z "$KEYSTORE_PASSWORD" ] || [ -z "$KEY_ALIAS" ] || [ -z "$KEY_PASSWORD" ]; then
+            echo "::error::KEYSTORE_PASSWORD, KEY_ALIAS, and KEY_PASSWORD secrets must all be set."
+            exit 1
+          fi
+          printf '%s' "$KEYSTORE_BASE64" | tr -d '[:space:]' | base64 -d > android/app/release.jks
           cat > android/key.properties <<EOF
           storeFile=release.jks
           storePassword=$KEYSTORE_PASSWORD
